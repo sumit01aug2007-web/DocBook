@@ -200,22 +200,34 @@ The backend APIs were tested using Postman, including:
 
 Screenshots demonstrating the functionality of DocBook are organized in the `evidence` folder.
 
-### 01 - Authentication
-- `evidence/01-Authentication/login-page.png`
-- `evidence/01-Authentication/register-page.png`
+## 01 - Authentication
 
-### 02 - Patient
-- `evidence/02-Patient/appointment-booking.png`
-- `evidence/02-Patient/patient-booking-success.png`
-- `evidence/02-Patient/patient-dashboard.png`
+### Login Page
+![Login Page](evidence/01-Authentication/login-page.png)
 
-### 03 - Doctor
-- `evidence/03-Doctor/doctor-dashboard.png`
-- `evidence/03-Doctor/doctor-dashboard.webp`
+### Register Page
+![Register Page](evidence/01-Authentication/register-page.png)
 
-### 04 - Admin
-- `evidence/04-Admin/admin-appointment-report.png`
+## 02 - Patient
 
+### Appointment Booking
+![Appointment Booking](evidence/02-Patient/appointment-booking.png)
+
+### Booking Success
+![Booking Success](evidence/02-Patient/patient-booking-success.png)
+
+### Patient Dashboard
+![Patient Dashboard](evidence/02-Patient/patient-dashboard.png)
+
+## 03 - Doctor
+
+### Doctor Dashboard
+![Doctor Dashboard](evidence/03-Doctor/doctor-dashboard.png)
+
+## 04 - Admin
+
+### Admin Appointment Report
+![Admin Report](evidence/04-Admin/admin-appointment-report.png)
 ### 05 - Postman
 Contains screenshots of API testing, including authentication, doctor operations, appointment booking, rescheduling, cancellation, completion and admin reports.
 
