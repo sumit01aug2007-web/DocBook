@@ -228,12 +228,48 @@ Screenshots demonstrating the functionality of DocBook are organized in the `evi
 
 ### Admin Appointment Report
 ![Admin Report](evidence/04-Admin/admin-appointment-report.png)
-### 05 - Postman
-Contains screenshots of API testing, including authentication, doctor operations, appointment booking, rescheduling, cancellation, completion and admin reports.
+## 05 - Postman API Testing
 
-### 06 - Database
-Contains screenshots of MongoDB collections, document records and database indexes.
+Screenshots of API testing performed using Postman.
 
+### Doctor Login
+![Doctor Login](evidence/05-Postman/doctor-login.png)
+
+### Appointment Booking
+![Appointment Booking](evidence/05-Postman/03-appointment-booking.png)
+
+### Appointment Rescheduling
+![Appointment Rescheduling](evidence/05-Postman/appointment-rescheduling.png)
+
+### Appointment Cancellation
+![Appointment Cancellation](evidence/05-Postman/appointment-cancellation.png)
+
+### Appointment Completion
+![Appointment Completion](evidence/05-Postman/appointment-completion.png)
+
+### Admin Login
+![Admin Login](evidence/05-Postman/admin-login.png)
+
+### Admin Monthly Report
+![Admin Monthly Report](evidence/05-Postman/admin-monthly-report.png)
+
+---
+
+## 06 - Database
+
+Screenshots of MongoDB collections and database indexes.
+
+### Users Collection
+![Users Collection](evidence/06-Database/users-collection.png)
+
+### Doctors Collection
+![Doctors Collection](evidence/06-Database/doctors-collection.png)
+
+### Appointments Collection
+![Appointments Collection](evidence/06-Database/appointments-collection.png)
+
+### Users Collection Indexes
+![Users Indexes](evidence/06-Database/users-indexes.png)
 ## Security Note
 
 Passwords are hashed using bcrypt. JWT access and refresh tokens are used for authentication, with refresh tokens stored as hashes in the database.
